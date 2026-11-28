@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo da Ana Clara</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff5f8;
+            color: #333;
+            margin: 0;
+        }
+
+        header {
+            background-color: #e9a4bd;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            max-width: 800px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        article {
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+        }
+
+        img {
+            width: 200px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .artigo-autor {
+            color: #a45b78;
+            font-size: 14px;
+        }
+
+        button {
+            background-color: #f7d5e2;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Universo da Ana Clara</h1>
+        <p>Um cantinho com dicas, novidades e assuntos variados!</p>
+    </header>
+
+    <main>
+
+        <article>
+            <h2>5 dicas para cuidar de você no dia a dia</h2>
+
+            <img src="imagens/autocuidado.jpg"
+            alt="Produtos de autocuidado e beleza">
+
+            <p class="artigo-autor">Por Ana Clara</p>
+
+            <p>Pequenos hábitos de autocuidado podem deixar nossos dias mais leves. Separei algumas dicas simples para você se cuidar e se sentir bem!</p>
+
+            <div>
+                <button>❤️ Curtir <span>0</span></button>
+                <button>👎 Não curtir <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <h2>Dicas de maquiagem para o dia a dia</h2>
+<img src="imagens/beleza.jpg" alt="Produtos de maquiagem">
+            <p class="artigo-autor">Por Ana Clara</p>
+
+            <p>Uma maquiagem simples pode realçar a beleza natural. Escolha produtos que combinem com você e aproveite para experimentar novos estilos!</p>
+
+            <div>
+                <button>💄 Curtir <span>0</span></button>
+                <button>👎 Não curtir <span>0</span></button>
+            </div>
+        </article>
+
+        <article>
+            <h2>Pequenos cuidados que fazem a diferença</h2>
+<img src="imagens/cuidados.jpg" alt="Cuidados com a pele e os cabelos">
+            <p class="artigo-autor">Por Ana Clara</p>
+
+            <p>Cuidar dos cabelos, da pele e do bem-estar são formas de demonstrar carinho por si mesma. Reserve um tempinho para você!</p>
+
+            <div>
+                <button>🌸 Curtir <span>0</span></button>
+                <button>👎 Não curtir <span>0</span></button>
+            </div>
+        </article>
+
+    </main>
+
+    <script>
+        let botoes = document.querySelectorAll("button");
+
+        botoes.forEach(function(botao) {
+            let curtiu = false;
+
+            botao.addEventListener("click", function() {
+                let contador = botao.querySelector("span");
+
+                if (curtiu === false) {
+                    contador.textContent++;
+                    curtiu = true;
+                } else {
+                    contador.textContent--;
+                    curtiu = false;
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
+
